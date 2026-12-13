@@ -1,6 +1,6 @@
 cask "call-to-meet-notch" do
-  version "1.46.0"
-  sha256 "bfe83959dd68282fdc0c70e9c6ab49f6f083d1270714e73b70a457322cd9a260"
+  version "1.54.0"
+  sha256 "5aef54274e2303ec09e98dd57ad328d393af5d6df2a7cb2d633b386af9cf8dab"
 
   url "https://ctm-mac.web.app/CallToMeetNotch.zip"
   name "Call to Meet Notch"
